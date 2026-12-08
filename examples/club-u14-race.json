@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "name": "Example club U14 race team",
+  "language": "en",
+  "track": "race",
+  "priorities": ["late_weight_shift", "back_seat", "hip_rotation", "held_edge"],
+  "judgeAs": { "intermediate": "advanced" },
+  "cues": {
+    "back_seat": { "default": "Shins into the boot tongues before the gate." },
+    "late_weight_shift": { "default": "Step onto the new outside ski early, before the gate." },
+    "hip_rotation": { "default": "Hips face down the hill; let the skis turn under you." }
+  },
+  "drills": [
+    {
+      "id": "club-long-javelin",
+      "name": "Long javelin",
+      "how": "Lift the inside ski and cross it over the outside ski tip, hips square to the fall line, for six turns on easy terrain.",
+      "fixes": ["hip_rotation", "upper_body_rotation"],
+      "minLevel": "intermediate"
+    }
+  ],
+  "drillFor": { "hip_rotation": "club-long-javelin", "back_seat": "javelin-turns" },
+  "programs": [
+    {
+      "name": "December block",
+      "weeks": [
+        { "focus": ["back_seat"], "drills": ["hands-on-knees", "railroad-tracks"], "note": "Easy terrain, stance first." },
+        { "focus": ["late_weight_shift"], "drills": ["thousand-steps"] },
+        { "focus": ["hip_rotation"], "drills": ["club-long-javelin", "brush-gate-corridor"] }
+      ]
+    }
+  ]
+}

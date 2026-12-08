@@ -1,0 +1,576 @@
+{
+  "formatVersion": 1,
+  "note": "The words a FallLineIQ coach model can use. Generated from FallLineIQ; do not edit by hand.",
+  "levels": [
+    "beginner",
+    "intermediate",
+    "advanced",
+    "racer"
+  ],
+  "languages": [
+    "en",
+    "fr",
+    "de"
+  ],
+  "tracks": [
+    "mountain",
+    "race",
+    "both"
+  ],
+  "phases": [
+    {
+      "id": "transition",
+      "letter": "A",
+      "name": "Transition / initiation"
+    },
+    {
+      "id": "load",
+      "letter": "B",
+      "name": "Early pressure build"
+    },
+    {
+      "id": "apex",
+      "letter": "C",
+      "name": "Apex"
+    },
+    {
+      "id": "release",
+      "letter": "D",
+      "name": "Release & re-center"
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "balance",
+      "name": "balance"
+    },
+    {
+      "id": "edging",
+      "name": "edging"
+    },
+    {
+      "id": "upperBody",
+      "name": "upper body"
+    },
+    {
+      "id": "timing",
+      "name": "timing"
+    },
+    {
+      "id": "line",
+      "name": "line"
+    }
+  ],
+  "faults": [
+    {
+      "id": "late_weight_shift",
+      "name": "Late weight shift",
+      "phase": "transition",
+      "dimension": "timing",
+      "views": [
+        "front",
+        "back",
+        "unknown"
+      ],
+      "description": "pressure reaches the new outside ski late, so the edges engage late and the turn skids in the fall line"
+    },
+    {
+      "id": "slow_edge_change",
+      "name": "Slow edge change",
+      "phase": "transition",
+      "dimension": "timing",
+      "views": [
+        "front",
+        "back",
+        "unknown"
+      ],
+      "description": "the skis linger flat between turns - a slow, passive reset"
+    },
+    {
+      "id": "hands_back",
+      "name": "Hands behind",
+      "phase": "transition",
+      "dimension": "upperBody",
+      "views": [
+        "side",
+        "unknown"
+      ],
+      "description": "hands fall behind the body instead of forward at belt-buckle height, so the hips follow them back"
+    },
+    {
+      "id": "back_seat",
+      "name": "Back seat",
+      "phase": "load",
+      "dimension": "balance",
+      "views": [
+        "side",
+        "unknown"
+      ],
+      "description": "hips sit behind the feet instead of over the mid-foot, so the shins leave the boot tongues"
+    },
+    {
+      "id": "late_edging",
+      "name": "Late edge engagement",
+      "phase": "load",
+      "dimension": "timing",
+      "views": [
+        "front",
+        "back",
+        "unknown"
+      ],
+      "description": "most of the edge angle comes after the fall line, so the top of the turn is skidded"
+    },
+    {
+      "id": "hip_rotation",
+      "name": "Hip rotation",
+      "phase": "load",
+      "dimension": "upperBody",
+      "views": [
+        "front",
+        "back",
+        "unknown"
+      ],
+      "description": "hips and shoulders turn with the skis in the first third instead of staying square to the fall line"
+    },
+    {
+      "id": "tip_lead",
+      "name": "Excessive tip lead",
+      "phase": "load",
+      "dimension": "upperBody",
+      "views": [
+        "side",
+        "unknown"
+      ],
+      "description": "the inside ski runs well ahead of the outside ski because the hips have rotated into the turn"
+    },
+    {
+      "id": "wedge_stance",
+      "name": "Wedge turn",
+      "phase": "apex",
+      "dimension": "balance",
+      "views": [
+        "front",
+        "back",
+        "unknown"
+      ],
+      "description": "the skis are in a wedge (snowplow) through the turn - feet far wider than the hips with almost no lean - instead of the inside ski matching the outside ski"
+    },
+    {
+      "id": "stiff_legs",
+      "name": "Stiff legs",
+      "phase": "apex",
+      "dimension": "balance",
+      "views": [
+        "side",
+        "unknown"
+      ],
+      "description": "legs nearly straight at the apex - standing tall instead of flexing ankles and knees"
+    },
+    {
+      "id": "bent_at_waist",
+      "name": "Bending at the waist",
+      "phase": "apex",
+      "dimension": "balance",
+      "views": [
+        "side",
+        "unknown"
+      ],
+      "description": "folding at the waist: the hips bend much more than the knees and the spine collapses"
+    },
+    {
+      "id": "narrow_stance",
+      "name": "Locked narrow stance",
+      "phase": "apex",
+      "dimension": "balance",
+      "views": [
+        "front",
+        "back",
+        "unknown"
+      ],
+      "description": "feet locked together instead of hip-width, so the legs cannot tip and flex independently"
+    },
+    {
+      "id": "banking",
+      "name": "Banking",
+      "phase": "apex",
+      "dimension": "edging",
+      "views": [
+        "front",
+        "back",
+        "unknown"
+      ],
+      "description": "the whole body leans into the turn instead of the hip moving into the hill to create angles"
+    },
+    {
+      "id": "cannot_lift_inside_ski",
+      "name": "Can't pick up the inside ski",
+      "phase": "apex",
+      "dimension": "balance",
+      "views": [
+        "front",
+        "back",
+        "unknown"
+      ],
+      "description": "the outside ski is tipped less than the body leans from it, so it cannot hold the turn alone: the skier rests on the inside ski (or the outside ski slides) and could not pick the inside ski up"
+    },
+    {
+      "id": "low_edge_angle",
+      "name": "Low edge angle",
+      "phase": "apex",
+      "dimension": "edging",
+      "views": [
+        "front",
+        "back",
+        "unknown"
+      ],
+      "description": "skis stay too flat for the skier's level - small edge angles and skidded arcs"
+    },
+    {
+      "id": "upper_body_rotation",
+      "name": "Torso over-turns",
+      "phase": "apex",
+      "dimension": "upperBody",
+      "views": [
+        "front",
+        "back",
+        "unknown"
+      ],
+      "description": "the torso turns with the skis at the apex instead of staying square to the fall line"
+    },
+    {
+      "id": "dropped_inside_shoulder",
+      "name": "Dropped inside shoulder",
+      "phase": "apex",
+      "dimension": "upperBody",
+      "views": [
+        "front",
+        "back",
+        "unknown"
+      ],
+      "description": "the inside shoulder drops toward the snow instead of staying level"
+    },
+    {
+      "id": "dropped_inside_hand",
+      "name": "Dropped inside hand",
+      "phase": "apex",
+      "dimension": "upperBody",
+      "views": [
+        "front",
+        "back",
+        "side",
+        "unknown"
+      ],
+      "description": "the inside hand drops, pulling the inside shoulder down and the hip out of the turn"
+    },
+    {
+      "id": "late_apex",
+      "name": "Late apex",
+      "phase": "apex",
+      "dimension": "timing",
+      "views": [
+        "front",
+        "back",
+        "unknown"
+      ],
+      "description": "peak load comes after the fall line instead of at it, so the turn is shaped late"
+    },
+    {
+      "id": "late_line",
+      "name": "Late line",
+      "phase": "apex",
+      "dimension": "line",
+      "views": [
+        "front",
+        "back",
+        "side",
+        "unknown"
+      ],
+      "description": "the skis reach the fall line below the gate instead of loading on the rise line above it"
+    },
+    {
+      "id": "held_edge",
+      "name": "Holding the edge past the fall line",
+      "phase": "release",
+      "dimension": "timing",
+      "views": [
+        "front",
+        "back",
+        "unknown"
+      ],
+      "description": "pressure is held past the fall line instead of released, so the skis drag and speed is lost"
+    },
+    {
+      "id": "standing_tall",
+      "name": "Standing too tall",
+      "phase": "release",
+      "dimension": "balance",
+      "views": [
+        "side",
+        "unknown"
+      ],
+      "description": "the legs are locked straight at the transition instead of returning to the athletic stance, so the reset comes late"
+    },
+    {
+      "id": "park_and_ride",
+      "name": "Park and ride",
+      "phase": "release",
+      "dimension": "timing",
+      "views": [
+        "side",
+        "unknown"
+      ],
+      "description": "the legs hold one position through the turn - no flexing to absorb or extending into the new turn"
+    },
+    {
+      "id": "none",
+      "name": "No clear fault",
+      "phase": null,
+      "dimension": null,
+      "views": [
+        "front",
+        "back",
+        "side",
+        "unknown"
+      ],
+      "description": "every measurement is in a normal range for the skier's level"
+    }
+  ],
+  "measurements": [
+    {
+      "id": "maxInclinationDeg",
+      "meaning": "degrees the legs (ankles to hips) lean from vertical at the apex; edge-angle proxy"
+    },
+    {
+      "id": "maxAngulationDeg",
+      "meaning": "degrees of hip/knee angulation: lower-body lean minus upper-body lean"
+    },
+    {
+      "id": "inclinationAtFallLineRatio",
+      "meaning": "lean at the fall line as a fraction of maximum lean (0-1); high = early edging"
+    },
+    {
+      "id": "kneeFlexionAtApexDeg",
+      "meaning": "knee angle of the outside (straighter) leg at the apex in degrees; 180 = straight leg"
+    },
+    {
+      "id": "hipFlexionAtApexDeg",
+      "meaning": "hip angle at the apex in degrees; 180 = upright"
+    },
+    {
+      "id": "flexionRangeDeg",
+      "meaning": "degrees the outside (straighter) knee flexes and extends through the turn"
+    },
+    {
+      "id": "stanceWidthRatio",
+      "meaning": "ankle distance divided by hip width at the apex"
+    },
+    {
+      "id": "shoulderTiltDeg",
+      "meaning": "shoulder line vs the slope at the apex in degrees; + = level/countered, - = inside shoulder dropped"
+    },
+    {
+      "id": "upperBodyRotationDeg",
+      "meaning": "shoulders vs hips at the apex in degrees; + = square to the fall line, - = rotated into the turn"
+    },
+    {
+      "id": "insideHandDrop",
+      "meaning": "inside wrist below the outside wrist, in torso lengths; + = dropped"
+    },
+    {
+      "id": "handsForward",
+      "meaning": "wrists ahead of the shoulders along the direction of travel, in torso lengths"
+    },
+    {
+      "id": "foreAft",
+      "meaning": "hips ahead (+) or behind (-) the feet along the direction of travel, in leg lengths"
+    },
+    {
+      "id": "edgeChangeMs",
+      "meaning": "milliseconds the skis spend nearly flat (within 5 degrees) at the edge change"
+    },
+    {
+      "id": "timeToEngageMs",
+      "meaning": "milliseconds from the edge change until the new edges are engaged (lean at 35% of its peak)"
+    },
+    {
+      "id": "engageFraction",
+      "meaning": "share of the turn (0-1) before the new edges are engaged; high = late weight shift"
+    },
+    {
+      "id": "rotationLoadDeg",
+      "meaning": "shoulders vs hips during the early pressure build in degrees; + = square to the fall line, - = rotated into the turn"
+    },
+    {
+      "id": "tipLead",
+      "meaning": "how far one foot leads the other along the direction of travel, in leg lengths"
+    },
+    {
+      "id": "apexFraction",
+      "meaning": "when peak load comes, as a share of the turn (0-1); 0.5 = mid-turn (fall line), higher = later"
+    },
+    {
+      "id": "holdPastFallLineFraction",
+      "meaning": "share of the turn (0-1) still at peak load after mid-turn (fall line); high = edge held past the fall line"
+    },
+    {
+      "id": "transitionKneeDeg",
+      "meaning": "straightest knee angle at the edge change into the next turn in degrees; 180 = standing tall"
+    },
+    {
+      "id": "outsideSkiMarginDeg",
+      "meaning": "at the apex, the outside ski's edge angle (outside shin) minus the lean of the body's centre of mass from the outside foot, in degrees; 0 or more = the outside ski is tipped enough to hold the turn alone, so the inside ski could be picked up; below 0 = the edge is flatter than the lean and the inside ski cannot come up"
+    },
+    {
+      "id": "apexAboveGateM",
+      "meaning": "meters above (+) or below (-) the gate where the skis point down the fall line"
+    },
+    {
+      "id": "clearanceM",
+      "meaning": "meters between the skis and the turning pole, outside it"
+    },
+    {
+      "id": "timeLossMs",
+      "meaning": "milliseconds lost against the fastest line through the same gates"
+    }
+  ],
+  "drills": [
+    {
+      "id": "double-pole-plant-slalom",
+      "name": "Double Pole Plant",
+      "minLevel": "intermediate",
+      "set": "both"
+    },
+    {
+      "id": "carved-wedge",
+      "name": "Carved Wedge",
+      "minLevel": "beginner",
+      "set": "both"
+    },
+    {
+      "id": "hands-on-knees",
+      "name": "Hands-on-Knees Carved Wedge",
+      "minLevel": "beginner",
+      "set": "both"
+    },
+    {
+      "id": "garland-turns",
+      "name": "Garland Turns",
+      "minLevel": "beginner",
+      "set": "both"
+    },
+    {
+      "id": "wedge-christie",
+      "name": "Wedge Christie",
+      "minLevel": "beginner",
+      "set": "both"
+    },
+    {
+      "id": "wedge-change-ups",
+      "name": "Wedge Change-Ups",
+      "minLevel": "beginner",
+      "set": "both"
+    },
+    {
+      "id": "thousand-steps",
+      "name": "Thousand-Step Turns",
+      "minLevel": "intermediate",
+      "set": "both"
+    },
+    {
+      "id": "railroad-tracks",
+      "name": "Railroad Tracks",
+      "minLevel": "intermediate",
+      "set": "both"
+    },
+    {
+      "id": "javelin-turns",
+      "name": "Javelin Turns",
+      "minLevel": "intermediate",
+      "set": "both"
+    },
+    {
+      "id": "count-the-turn",
+      "name": "Count the Turn (1-2-3)",
+      "minLevel": "intermediate",
+      "set": "mountain"
+    },
+    {
+      "id": "brush-gate-corridor",
+      "name": "Brush-Gate Corridor",
+      "minLevel": "intermediate",
+      "set": "race"
+    },
+    {
+      "id": "one-ski-skiing",
+      "name": "One-Ski Carves",
+      "minLevel": "advanced",
+      "set": "both"
+    },
+    {
+      "id": "stork-turns",
+      "name": "Stork Turns",
+      "minLevel": "advanced",
+      "set": "mountain"
+    },
+    {
+      "id": "pivot-slips",
+      "name": "Pivot Slips",
+      "minLevel": "advanced",
+      "set": "both"
+    },
+    {
+      "id": "leapers",
+      "name": "Leapers",
+      "minLevel": "advanced",
+      "set": "both"
+    },
+    {
+      "id": "corridor-short-turns",
+      "name": "Short Turns in a Corridor",
+      "minLevel": "advanced",
+      "set": "both"
+    },
+    {
+      "id": "high-rise-line-brush",
+      "name": "High Rise-Line Brushy",
+      "minLevel": "advanced",
+      "set": "race"
+    },
+    {
+      "id": "apex-to-release-timing",
+      "name": "Apex-to-Release Timing Challenge",
+      "minLevel": "advanced",
+      "set": "race"
+    },
+    {
+      "id": "low-rise-line-brush",
+      "name": "Low Rise-Line Brushy",
+      "minLevel": "racer",
+      "set": "race"
+    },
+    {
+      "id": "apex-snap",
+      "name": "Apex Snap",
+      "minLevel": "racer",
+      "set": "race"
+    },
+    {
+      "id": "fall-line-release-corridor",
+      "name": "Fall Line Release Corridor",
+      "minLevel": "racer",
+      "set": "race"
+    },
+    {
+      "id": "stubby-rhythm-change",
+      "name": "Stubby Rhythm Change (6-6-4-4)",
+      "minLevel": "racer",
+      "set": "race"
+    }
+  ],
+  "childWords": {
+    "age": 12,
+    "pattern": "\\b(apex|rise line|angulat\\w*|stack\\w*|retract\\w*|counter\\w*|load\\w*|first third|edge angle)\\b|\\d|\\bmetres?\\b",
+    "flags": "i",
+    "note": "A cue that matches this pattern is not used for skiers this age or younger."
+  }
+}

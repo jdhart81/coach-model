@@ -1,0 +1,1068 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://falllineiq.com/schema/coach-model.v1.json",
+  "title": "FallLineIQ coach model, format v1",
+  "description": "A coach’s priorities, cue wording, drills and programs as data. The schema covers the shape; src/check.mjs also checks the rules a schema cannot (no links or markup in text, unique drill ids, judgeAs one step at most, drill references).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "formatVersion",
+    "name",
+    "language"
+  ],
+  "properties": {
+    "formatVersion": {
+      "const": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "language": {
+      "enum": [
+        "en",
+        "fr",
+        "de"
+      ]
+    },
+    "track": {
+      "enum": [
+        "mountain",
+        "race",
+        "both"
+      ]
+    },
+    "priorities": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "late_weight_shift",
+          "slow_edge_change",
+          "hands_back",
+          "back_seat",
+          "late_edging",
+          "hip_rotation",
+          "tip_lead",
+          "wedge_stance",
+          "stiff_legs",
+          "bent_at_waist",
+          "narrow_stance",
+          "banking",
+          "cannot_lift_inside_ski",
+          "low_edge_angle",
+          "upper_body_rotation",
+          "dropped_inside_shoulder",
+          "dropped_inside_hand",
+          "late_apex",
+          "late_line",
+          "held_edge",
+          "standing_tall",
+          "park_and_ride",
+          "none"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "judgeAs": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "beginner": {
+          "enum": [
+            "beginner",
+            "intermediate",
+            "advanced",
+            "racer"
+          ]
+        },
+        "intermediate": {
+          "enum": [
+            "beginner",
+            "intermediate",
+            "advanced",
+            "racer"
+          ]
+        },
+        "advanced": {
+          "enum": [
+            "beginner",
+            "intermediate",
+            "advanced",
+            "racer"
+          ]
+        },
+        "racer": {
+          "enum": [
+            "beginner",
+            "intermediate",
+            "advanced",
+            "racer"
+          ]
+        }
+      }
+    },
+    "cues": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "late_weight_shift": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "slow_edge_change": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "hands_back": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "back_seat": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "late_edging": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "hip_rotation": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "tip_lead": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "wedge_stance": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "stiff_legs": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "bent_at_waist": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "narrow_stance": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "banking": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "cannot_lift_inside_ski": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "low_edge_angle": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "upper_body_rotation": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "dropped_inside_shoulder": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "dropped_inside_hand": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "late_apex": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "late_line": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "held_edge": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "standing_tall": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "park_and_ride": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        },
+        "none": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "beginner": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "intermediate": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "advanced": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            },
+            "racer": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160
+            }
+          }
+        }
+      }
+    },
+    "drills": {
+      "type": "array",
+      "maxItems": 40,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "how",
+          "fixes"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]{1,39}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60
+          },
+          "how": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 600
+          },
+          "fixes": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "late_weight_shift",
+                "slow_edge_change",
+                "hands_back",
+                "back_seat",
+                "late_edging",
+                "hip_rotation",
+                "tip_lead",
+                "wedge_stance",
+                "stiff_legs",
+                "bent_at_waist",
+                "narrow_stance",
+                "banking",
+                "cannot_lift_inside_ski",
+                "low_edge_angle",
+                "upper_body_rotation",
+                "dropped_inside_shoulder",
+                "dropped_inside_hand",
+                "late_apex",
+                "late_line",
+                "held_edge",
+                "standing_tall",
+                "park_and_ride",
+                "none"
+              ]
+            },
+            "minItems": 1,
+            "maxItems": 8,
+            "uniqueItems": true
+          },
+          "minLevel": {
+            "enum": [
+              "beginner",
+              "intermediate",
+              "advanced",
+              "racer"
+            ]
+          }
+        }
+      }
+    },
+    "drillFor": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "late_weight_shift": {
+          "type": "string"
+        },
+        "slow_edge_change": {
+          "type": "string"
+        },
+        "hands_back": {
+          "type": "string"
+        },
+        "back_seat": {
+          "type": "string"
+        },
+        "late_edging": {
+          "type": "string"
+        },
+        "hip_rotation": {
+          "type": "string"
+        },
+        "tip_lead": {
+          "type": "string"
+        },
+        "wedge_stance": {
+          "type": "string"
+        },
+        "stiff_legs": {
+          "type": "string"
+        },
+        "bent_at_waist": {
+          "type": "string"
+        },
+        "narrow_stance": {
+          "type": "string"
+        },
+        "banking": {
+          "type": "string"
+        },
+        "cannot_lift_inside_ski": {
+          "type": "string"
+        },
+        "low_edge_angle": {
+          "type": "string"
+        },
+        "upper_body_rotation": {
+          "type": "string"
+        },
+        "dropped_inside_shoulder": {
+          "type": "string"
+        },
+        "dropped_inside_hand": {
+          "type": "string"
+        },
+        "late_apex": {
+          "type": "string"
+        },
+        "late_line": {
+          "type": "string"
+        },
+        "held_edge": {
+          "type": "string"
+        },
+        "standing_tall": {
+          "type": "string"
+        },
+        "park_and_ride": {
+          "type": "string"
+        },
+        "none": {
+          "type": "string"
+        }
+      }
+    },
+    "programs": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "weeks"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60
+          },
+          "weeks": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 26,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "focus": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "late_weight_shift",
+                      "slow_edge_change",
+                      "hands_back",
+                      "back_seat",
+                      "late_edging",
+                      "hip_rotation",
+                      "tip_lead",
+                      "wedge_stance",
+                      "stiff_legs",
+                      "bent_at_waist",
+                      "narrow_stance",
+                      "banking",
+                      "cannot_lift_inside_ski",
+                      "low_edge_angle",
+                      "upper_body_rotation",
+                      "dropped_inside_shoulder",
+                      "dropped_inside_hand",
+                      "late_apex",
+                      "late_line",
+                      "held_edge",
+                      "standing_tall",
+                      "park_and_ride",
+                      "none"
+                    ]
+                  },
+                  "maxItems": 8,
+                  "uniqueItems": true
+                },
+                "drills": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "maxItems": 8
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 280
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

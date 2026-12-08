@@ -1,0 +1,6 @@
+{
+  "formatVersion": 1,
+  "name": "My coaching",
+  "language": "en",
+  "cues": { "back_seat": { "default": "Shins forward, hands where you can see them." } }
+}
