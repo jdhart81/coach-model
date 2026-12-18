@@ -3,14 +3,29 @@
   "version": "0.1.0",
   "description": "The open format for FallLineIQ coach models: write your coaching as data, check it, publish it to your athletes.",
   "type": "module",
-  "license": "Apache-2.0",
+  "license": "Apache-2.0 AND CC-BY-4.0",
   "private": true,
-  "bin": { "coach-model-check": "src/check.mjs" },
-  "exports": { ".": "./src/check.mjs", "./vocabulary.json": "./vocabulary/vocabulary.json" },
-  "files": ["src", "vocabulary", "schema", "examples", "README.md", "LICENSE"],
-  "engines": { "node": ">=20" },
+  "bin": {
+    "coach-model-check": "src/check.mjs"
+  },
+  "exports": {
+    ".": "./src/check.mjs",
+    "./vocabulary.json": "./vocabulary/vocabulary.json"
+  },
+  "files": [
+    "src",
+    "vocabulary",
+    "schema",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "test": "node --test test/*.test.mjs",
     "check": "node src/check.mjs"
-  }
+  },
+  "homepage": "https://falllineiq.com"
 }

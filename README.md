@@ -22,8 +22,15 @@ Give your AI agent (Claude, ChatGPT or any other) your teaching notes and this r
 > Build my FallLineIQ coach model from these notes. Use only ids from vocabulary/vocabulary.json, follow
 > schema/coach-model.v1.schema.json, then run `node src/check.mjs model.json` and fix every problem it lists.
 
-Then, in the FallLineIQ app (Coach Pro), open **My coaching model**, import the file and switch it on for your
-team. *(Coming soon.)*
+### Or connect your agent to FallLineIQ directly
+
+Add `https://falllineiq.com/mcp` as a custom connector in Claude, ChatGPT or Gemini and sign in with your
+FallLineIQ account. Your agent can then read this vocabulary, check a model, preview it on a sample run (the
+standard coaching next to yours) and save it as a draft in your account. Checking works on any plan; previewing,
+saving and reading your model are part of **Coach Pro** (7-day free trial at https://falllineiq.com/?upgrade=coach).
+
+A saved draft never reaches athletes on its own: open **Coach > Your coaching model** in the FallLineIQ app, review
+it and switch it on for your team.
 
 ## What is here
 
@@ -61,3 +68,11 @@ library stay private. This repository is the language a coach model is written i
 ## Licence
 
 Apache-2.0. "FallLineIQ" and its logo are trademarks of Viridis North LLC and are not covered by the licence.
+
+## Licence
+
+- Code (`src/`, `test/`): [Apache License 2.0](LICENSE).
+- The format (`vocabulary/`, `schema/`, `examples/`): [Creative Commons Attribution 4.0 International](vocabulary/LICENSE.md)
+  (CC BY 4.0). Use it in your own tools; credit "FallLineIQ coach model format".
+
+FallLineIQ is a trademark of Viridis North LLC. The licences cover this repository, not the FallLineIQ app or service.
